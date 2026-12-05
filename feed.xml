@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>firehymn</title>
+  <subtitle>Writing by firehymn.</subtitle>
+  <link href="https://firehymn.github.io/"/>
+  <link rel="self" href="https://firehymn.github.io/feed.xml"/>
+  <id>https://firehymn.github.io/</id>
+  <updated>1970-01-01T00:00:00Z</updated>
+  <author><name>firehymn</name></author>
+</feed>

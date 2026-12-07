@@ -101,7 +101,6 @@ footer.site {
   color: var(--muted);
   font-size: 12px;
 }
-footer.site a { color: var(--muted); }
 .draft-banner {
   margin: 0 0 0.75rem;
   padding: 4px 8px;
@@ -115,12 +114,11 @@ footer.site a { color: var(--muted); }
 .tags { display: inline-flex; flex-wrap: wrap; gap: 4px; }
 .tag {
   font: 11px/1.5 var(--mono);
-  color: var(--muted);
   padding: 0 5px;
   border: 1px solid var(--rule);
   border-radius: 3px;
 }
-.tag:hover { color: var(--accent); border-color: currentColor; text-decoration: none; }
+.tag:hover { border-color: currentColor; }
 
 /* post list */
 ul.posts { list-style: none; margin: 0; padding: 0; }
@@ -133,8 +131,7 @@ ul.posts li {
   border-bottom: 1px solid var(--rule);
 }
 ul.posts li:last-child { border-bottom: 0; }
-ul.posts .title { color: var(--fg); font-weight: 500; }
-ul.posts .title:hover { color: var(--accent); }
+ul.posts .title { font-weight: 500; }
 ul.posts .tags { justify-content: flex-end; }
 ul.posts .summary { grid-column: 2 / -1; margin: 1px 0 0; color: var(--muted); font-size: 13px; }
 .empty { color: var(--muted); }
@@ -153,16 +150,42 @@ ul.posts .summary { grid-column: 2 / -1; margin: 1px 0 0; color: var(--muted); f
 .post { font-size: 15px; line-height: 1.45; }
 .post p, .post ul, .post ol, .post blockquote, .post pre, .post table, .post figure { margin: 0 0 0.7em; }
 /* Keep running text at a readable measure inside the wider page; code, tables and images use the full width. */
-.post p, .post ul, .post ol, .post blockquote, .post h2, .post h3 { max-width: 46rem; }
 .post h2 { font-size: 1.1rem; margin: 1.4em 0 0.4em; line-height: 1.25; }
 .post h3 { font-size: 1rem; margin: 1.2em 0 0.3em; line-height: 1.3; }
 .post ul, .post ol { padding-left: 1.3em; }
 .post li { margin: 0.15em 0; }
-.post blockquote { padding: 0 0 0 0.8em; border-left: 2px solid var(--rule); color: var(--muted); }
+.post blockquote { padding: 0 0 0 0.8em; border-left: 2px solid var(--rule); }
 .post hr { border: 0; border-top: 1px solid var(--rule); margin: 1.5em 0; }
 .post img, .post video { max-width: 100%; height: auto; border-radius: 3px; }
 .post figure { margin-left: 0; margin-right: 0; }
 .post figcaption { color: var(--muted); font-size: 12px; margin-top: 3px; }
+/* <x-quote> (see _blog/TAGS.md) */
+.post figure.quote { margin: 0.2em 0 1em; }
+.post figure.quote blockquote { margin: 0; color: var(--fg); }
+.post figure.quote blockquote p { margin: 0 0 0.35em; }
+.post figure.quote blockquote > div + div { margin-top: 0.45em; }
+.post figure.quote figcaption { margin-top: 4px; }
+.post figure.quote cite { font-style: italic; }
+.post .q-original { font-family: "Kohinoor Devanagari", "Nirmala UI", "Noto Sans Devanagari", "Mangal", var(--sans); }
+.post .q-translit { font-style: italic; color: var(--muted); }
+.post .quote-scripture .q-original { font-size: 1.12em; line-height: 1.6; }
+.post .quote-commentary { font-size: 14px; }
+.post .quote-commentary blockquote { margin-left: 0.8em; }
+/* <x-spoiler> */
+.post details.spoiler { margin: 0.3em 0 1em; border: 1px solid var(--rule); border-radius: 4px; }
+.post details.spoiler > summary { list-style: none; cursor: pointer; padding: 5px 10px; font-weight: 500; }
+.post details.spoiler > summary::-webkit-details-marker { display: none; }
+.post details.spoiler > summary::before { content: "\25B8"; display: inline-block; width: 0.9em; margin-right: 0.3em; text-align: center; color: var(--muted); transition: transform 0.15s; }
+.post details.spoiler[open] > summary::before { transform: rotate(90deg); }
+.post details.spoiler > summary:hover { background: var(--hover); }
+.post details.spoiler > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.post details.spoiler[open] > summary { border-bottom: 1px solid var(--rule); }
+.post .spoiler-body { padding: 8px 10px 1px; }
+.post .spoiler-body > :last-child { margin-bottom: 0.7em; }
+/* <x-img> */
+.post figure.img { margin: 0.3em 0 1em; }
+.post figure.img img { display: block; }
+.post figure.img .origin { display: block; font-size: 11px; margin-top: 1px; }
 .post code { font: 0.86em var(--mono); background: var(--code); padding: 1px 4px; border-radius: 3px; }
 .post pre { background: var(--code); padding: 8px 10px; border-radius: 4px; overflow-x: auto; line-height: 1.4; }
 .post pre code { background: none; padding: 0; }
@@ -215,9 +238,7 @@ dialog.search::backdrop { background: rgba(10, 10, 12, 0.35); backdrop-filter: b
   align-items: baseline;
   padding: 5px 8px;
   border-radius: 5px;
-  color: var(--fg);
 }
-.search-results a:hover { text-decoration: none; }
 .search-results [aria-selected="true"] a { background: var(--hover); }
 .search-results .r-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .search-results .r-tags { font: 11px var(--mono); color: var(--muted); white-space: nowrap; }
@@ -235,3 +256,23 @@ dialog.search::backdrop { background: rgba(10, 10, 12, 0.35); backdrop-filter: b
 }
 .search-hint kbd { margin-right: 1px; }
 .search-count { margin-left: auto; }
+
+/* Contents list (posts with `toc:` in their header). Under the title it is a plain, compact list; the copy that
+   follows the page (.toc-float, added by site.js) sits left of the text only when the window has room for it. */
+.toc { margin: 0.2rem 0 1.4rem; font-size: 13px; line-height: 1.35; }
+.toc .toc-title { margin: 0 0 0.35em; color: var(--muted); font-size: 12px; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; }
+.toc ul { list-style: none; margin: 0; padding: 0; }
+.toc li { margin: 0.12em 0; }
+.toc li.toc-h3 { padding-left: 1em; }
+.toc-float {
+  position: fixed; top: 1.25rem; z-index: 5; margin: 0; max-height: calc(100vh - 2.5rem); overflow-y: auto;
+  padding: 2px 0; scrollbar-width: thin; opacity: 0; visibility: hidden; transition: opacity 0.15s, visibility 0.15s;
+}
+.toc-float.shown { opacity: 1; visibility: visible; }
+.toc-float li { margin: 0; }
+.toc-float a { display: block; padding: 2px 0 2px 9px; border-left: 2px solid var(--rule); }
+.toc-float li.toc-h3 { padding-left: 0; }
+.toc-float li.toc-h3 a { padding-left: 19px; }
+.toc-float a.active { border-left-color: var(--accent); font-weight: 600; }
+@media (prefers-reduced-motion: reduce) { .toc-float { transition: none; } }
+@media print { .toc-float { display: none; } }

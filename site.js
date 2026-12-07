@@ -139,8 +139,66 @@
     return t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName));
   }
 
+  // Contents list (posts with `toc:` in their header). The list under the title stays where it is; once it has
+  // scrolled out of view, a copy floats to the left of the text when the window leaves room for it, and the
+  // section being read is highlighted in that copy.
+  function initToc() {
+    var toc = document.querySelector("article nav.toc");
+    var main = document.querySelector("main");
+    if (!toc || !main || !window.requestAnimationFrame) return;
+    var float = toc.cloneNode(true);
+    float.className = "toc toc-float";
+    float.setAttribute("aria-label", "Contents (follows the page)");
+    document.body.appendChild(float);
+    var links = float.querySelectorAll("a[href^='#']");
+    var heads = [];
+    for (var i = 0; i < links.length; i++) {
+      heads.push(document.getElementById(links[i].getAttribute("href").slice(1)));
+    }
+    var GAP = 24, MIN = 160, MAX = 280, LINE = 90, fits = false, active = -1, queued = false;
+
+    function layout() {
+      var room = main.getBoundingClientRect().left - GAP - 16;
+      fits = room >= MIN;
+      if (fits) {
+        var w = Math.min(room, MAX);
+        float.style.width = w + "px";
+        float.style.left = (main.getBoundingClientRect().left - GAP - w) + "px";
+      }
+    }
+
+    function update() {
+      queued = false;
+      var shown = fits && toc.getBoundingClientRect().bottom < 0;
+      float.classList.toggle("shown", shown);
+      // The current section: the last heading that has reached the top area of the window.
+      var now = -1;
+      for (var i = 0; i < heads.length; i++) {
+        if (heads[i] && heads[i].getBoundingClientRect().top <= LINE) now = i;
+      }
+      if (now === active) return;
+      if (active >= 0) { links[active].classList.remove("active"); links[active].removeAttribute("aria-current"); }
+      active = now;
+      if (active < 0) return;
+      var a = links[active];
+      a.classList.add("active");
+      a.setAttribute("aria-current", "location");
+      // Keep the highlighted entry visible inside a long floating list (without scrolling the page).
+      var top = a.offsetTop, bottom = top + a.offsetHeight;
+      if (top < float.scrollTop + 8) float.scrollTop = top - 8;
+      else if (bottom > float.scrollTop + float.clientHeight - 8) float.scrollTop = bottom - float.clientHeight + 8;
+    }
+
+    function schedule() { if (!queued) { queued = true; window.requestAnimationFrame(update); } }
+    window.addEventListener("scroll", schedule, { passive: true });
+    window.addEventListener("resize", function () { layout(); schedule(); });
+    layout();
+    update();
+  }
+
   function init() {
     syncThemeButton();
+    initToc();
     document.querySelectorAll("[data-theme-toggle]").forEach(function (b) { b.addEventListener("click", toggleTheme); });
 
     dialog = document.getElementById("search");

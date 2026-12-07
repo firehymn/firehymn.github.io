@@ -5,6 +5,77 @@
   <link href="https://firehymn.github.io/"/>
   <link rel="self" href="https://firehymn.github.io/feed.xml"/>
   <id>https://firehymn.github.io/</id>
-  <updated>1970-01-01T00:00:00Z</updated>
+  <updated>2026-12-07T00:00:00Z</updated>
   <author><name>firehymn</name></author>
+  <entry>
+    <title>The Advaitasiddhi of Madhusūdana Sarasvatī</title>
+    <link href="https://firehymn.github.io/posts/advaitasiddhi/"/>
+    <id>https://firehymn.github.io/posts/advaitasiddhi/</id>
+    <published>2026-12-07T00:00:00Z</published>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <summary>Madhusūdana Sarasvatī&#x27;s Advaitasiddhi, complete, passage by passage in Sanskrit, IAST and English: Gaṅgānātha Jhā&#x27;s 1917 translation for the first twenty-five topics and a new translation for the rest.</summary>
+    <category term="madhusudana"/>
+    <category term="advaitasiddhi"/>
+    <category term="advaita"/>
+    <category term="vedanta"/>
+  </entry>
+  <entry>
+    <title>Sureśvara&#x27;s Naiṣkarmyasiddhi</title>
+    <link href="https://firehymn.github.io/posts/naishkarmyasiddhi/"/>
+    <id>https://firehymn.github.io/posts/naishkarmyasiddhi/</id>
+    <published>2026-12-06T00:00:00Z</published>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>Sureśvara&#x27;s Naiṣkarmyasiddhi, all four chapters verse by verse, in Sanskrit, IAST and a new English translation.</summary>
+    <category term="suresvara"/>
+    <category term="naishkarmyasiddhi"/>
+    <category term="advaita"/>
+    <category term="vedanta"/>
+  </entry>
+  <entry>
+    <title>The Māṇḍūkya Upaniṣad, with Gauḍapāda&#x27;s Kārikā and Śaṅkara&#x27;s Commentary</title>
+    <link href="https://firehymn.github.io/posts/mandukya-karika/"/>
+    <id>https://firehymn.github.io/posts/mandukya-karika/</id>
+    <published>2026-12-06T00:00:00Z</published>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>The Māṇḍūkya Upaniṣad and Gauḍapāda&#x27;s Kārikā in Sanskrit, IAST and English, with Śaṅkara&#x27;s commentary on each verse.</summary>
+    <category term="mandukya"/>
+    <category term="gaudapada"/>
+    <category term="sankara"/>
+    <category term="upanishad"/>
+    <category term="commentary"/>
+  </entry>
+  <entry>
+    <title>The Īśa Upaniṣad, with Śaṅkara&#x27;s Commentary</title>
+    <link href="https://firehymn.github.io/posts/isha-upanishad/"/>
+    <id>https://firehymn.github.io/posts/isha-upanishad/</id>
+    <published>2026-12-06T00:00:00Z</published>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>The Īśa Upaniṣad in Sanskrit, IAST and English, with Śaṅkara&#x27;s commentary on each mantra.</summary>
+    <category term="isha"/>
+    <category term="sankara"/>
+    <category term="upanishad"/>
+    <category term="commentary"/>
+  </entry>
+  <entry>
+    <title>The Bhagavad Gītā, with the Commentaries of Śaṅkara, Abhinavagupta and Madhusūdana</title>
+    <link href="https://firehymn.github.io/posts/bhagavad-gita/"/>
+    <id>https://firehymn.github.io/posts/bhagavad-gita/</id>
+    <published>2026-12-06T00:00:00Z</published>
+    <updated>2026-12-06T00:00:00Z</updated>
+    <summary>All 700 verses in Sanskrit, IAST and English, with the commentaries of Śaṅkara, Abhinavagupta and Madhusūdana Sarasvatī.</summary>
+    <category term="gita"/>
+    <category term="sankara"/>
+    <category term="abhinavagupta"/>
+    <category term="madhusudana"/>
+    <category term="scripture"/>
+    <category term="commentary"/>
+  </entry>
+  <entry>
+    <title>Design Demo</title>
+    <link href="https://firehymn.github.io/posts/20261205demo/"/>
+    <id>https://firehymn.github.io/posts/20261205demo/</id>
+    <published>2026-12-05T00:00:00Z</published>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <summary>Design Demo</summary>
+  </entry>
 </feed>

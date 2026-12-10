@@ -5,8 +5,16 @@
   <link href="https://firehymn.github.io/"/>
   <link rel="self" href="https://firehymn.github.io/feed.xml"/>
   <id>https://firehymn.github.io/</id>
-  <updated>2026-12-08T00:00:00Z</updated>
+  <updated>2026-12-09T00:00:00Z</updated>
   <author><name>firehymn</name></author>
+  <entry>
+    <title>Library</title>
+    <link href="https://firehymn.github.io/posts/library/"/>
+    <id>https://firehymn.github.io/posts/library/</id>
+    <published>2026-12-09T00:00:00Z</published>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <summary>Every text on this site, grouped by kind.</summary>
+  </entry>
   <entry>
     <title>Śrīmad Bhāgavatam, Book 12</title>
     <link href="https://firehymn.github.io/posts/srimad-bhagavatam-12/"/>
@@ -213,13 +221,5 @@
     <category term="madhusudana"/>
     <category term="scripture"/>
     <category term="commentary"/>
-  </entry>
-  <entry>
-    <title>Design Demo</title>
-    <link href="https://firehymn.github.io/posts/20261205demo/"/>
-    <id>https://firehymn.github.io/posts/20261205demo/</id>
-    <published>2026-12-05T00:00:00Z</published>
-    <updated>2026-12-05T00:00:00Z</updated>
-    <summary>Design Demo</summary>
   </entry>
 </feed>

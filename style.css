@@ -45,11 +45,11 @@
 
 /* base */
 *, *::before, *::after { box-sizing: border-box; }
-html { background: var(--bg); color: var(--fg); -webkit-text-size-adjust: 100%; }
+html { background: var(--bg); color: var(--fg); -webkit-text-size-adjust: 100%; scroll-padding-top: 3.5rem; }
 body {
   margin: 0 auto;
   max-width: 64rem;
-  padding: 0.75rem 1.25rem 2.5rem;
+  padding: 0 1.25rem 2.5rem;
   font: 14px/1.42 var(--sans);
   font-feature-settings: "tnum" 1;
 }
@@ -82,15 +82,22 @@ button {
 button:hover { color: var(--fg); background: var(--hover); }
 
 /* chrome */
+/* The top bar stays at the top of the window while the page scrolls (scroll-padding-top on html keeps jumps to
+   #anchors clear of it). */
 header.site {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--bg);
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding: 0 0 0.5rem;
+  padding: 0.75rem 0 0.5rem;
   margin: 0 0 1rem;
   border-bottom: 1px solid var(--rule);
 }
+@media print { header.site { position: static; } }
 .site-title { color: var(--fg); font-weight: 650; letter-spacing: 0.01em; }
 .site-tools { display: flex; gap: 6px; }
 .search-open { font-size: 12px; }

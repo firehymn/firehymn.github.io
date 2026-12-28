@@ -1,4 +1,4 @@
-// firehymn: theme toggle and Cmd/Ctrl+K search. No dependencies.
+// firehymn: theme toggle, Devanagari/IAST switch and Cmd/Ctrl+K search. No dependencies.
 (function () {
   "use strict";
   var root = document.documentElement;
@@ -22,6 +22,50 @@
     syncThemeButton();
   }
   if (darkQuery && darkQuery.addEventListener) darkQuery.addEventListener("change", syncThemeButton);
+
+  // ---------- script switch (Devanagari / IAST) ----------
+  // Quotes with both scripts (figure.quote.scripts) show one at a time. The header switch sets the default for
+  // every quote, is remembered, and resets the page's quotes; each quote's own switch then overrides it.
+  var SWITCH = '<span lang="sa">\u0905</span><span lang="sa-Latn">a</span>';
+  function pageScript() { return root.dataset.script === "iast" ? "iast" : "deva"; }
+  function syncScriptButton(b, script) {
+    b.setAttribute("aria-pressed", String(script === "iast"));
+    var what = b.hasAttribute("data-global") ? " by default" : "";
+    b.title = script === "iast" ? "Show Devanagari" + what : "Show transliteration (IAST)" + what;
+    b.setAttribute("aria-label", b.title);
+  }
+  function initScripts() {
+    var quotes = document.querySelectorAll("figure.quote.scripts");
+    quotes.forEach(function (fig) {
+      var bq = fig.querySelector("blockquote");
+      if (!bq) return;
+      var b = document.createElement("button");
+      b.type = "button";
+      b.className = "script-toggle";
+      b.innerHTML = SWITCH;
+      syncScriptButton(b, pageScript());
+      b.addEventListener("click", function () {
+        var next = (fig.dataset.script || pageScript()) === "iast" ? "deva" : "iast";
+        fig.dataset.script = next;
+        syncScriptButton(b, next);
+      });
+      bq.insertBefore(b, bq.firstChild);
+    });
+    document.querySelectorAll("[data-script-toggle][data-global]").forEach(function (g) {
+      syncScriptButton(g, pageScript());
+      g.addEventListener("click", function () {
+        var next = pageScript() === "iast" ? "deva" : "iast";
+        if (next === "iast") root.dataset.script = "iast"; else delete root.dataset.script;
+        try { localStorage.setItem("script", next); } catch (e) {}
+        syncScriptButton(g, next);
+        quotes.forEach(function (fig) {
+          delete fig.dataset.script;
+          var b = fig.querySelector(".script-toggle");
+          if (b) syncScriptButton(b, next);
+        });
+      });
+    });
+  }
 
   // ---------- search ----------
   var dialog, input, list, count, items = null, loading = null, results = [], selected = 0;
@@ -198,6 +242,7 @@
 
   function init() {
     syncThemeButton();
+    initScripts();
     initToc();
     document.querySelectorAll("[data-theme-toggle]").forEach(function (b) { b.addEventListener("click", toggleTheme); });
 

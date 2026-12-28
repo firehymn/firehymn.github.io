@@ -178,6 +178,34 @@ ul.posts .summary { grid-column: 2 / -1; margin: 1px 0 0; color: var(--muted); f
 .post .quote-scripture .q-original { font-size: 1.12em; line-height: 1.6; }
 .post .quote-commentary { font-size: 14px; }
 .post .quote-commentary blockquote { margin-left: 0.8em; }
+
+/* Script switch. A quote with both Devanagari and IAST shows one at a time (site.js adds the small
+   अ|a switch). The page default comes from data-script on <html> (the header switch, remembered); a quote's
+   own data-script overrides it. Without JavaScript, and in print, both stay visible. */
+.script-toggle { gap: 0; padding: 0 2px; font-size: 12px; }
+.script-toggle span { padding: 0 4px; border-radius: 3px; color: var(--faint); line-height: 18px; }
+.script-toggle span[lang="sa"] { font-family: "Kohinoor Devanagari", "Nirmala UI", "Noto Sans Devanagari", "Mangal", var(--sans); }
+.script-toggle[aria-pressed="false"] span[lang="sa"],
+.script-toggle[aria-pressed="true"] span[lang="sa-Latn"] { color: var(--fg); background: var(--hover); }
+.script-toggle:hover { background: none; }
+.script-toggle:hover span { color: var(--muted); }
+.script-toggle[aria-pressed="false"]:hover span[lang="sa"],
+.script-toggle[aria-pressed="true"]:hover span[lang="sa-Latn"] { color: var(--fg); }
+.post .quote .script-toggle { float: right; height: 20px; margin: 1px 0 2px 10px; font-size: 11px; border-color: transparent; }
+.post .quote:hover .script-toggle, .post .quote .script-toggle:focus-visible { border-color: var(--rule); }
+.js .quote.scripts .q-translit,
+.js[data-script="iast"] .quote.scripts .q-original { display: none; }
+.js[data-script="iast"] .quote.scripts .q-translit { display: block; }
+.js .quote.scripts[data-script="deva"] .q-original { display: block; }
+.js .quote.scripts[data-script="deva"] .q-translit { display: none; }
+.js .quote.scripts[data-script="iast"] .q-original { display: none; }
+.js .quote.scripts[data-script="iast"] .q-translit { display: block; }
+.js .post .quote.scripts .q-translit { color: var(--fg); }
+@media print {
+  .script-toggle { display: none !important; }
+  .js .quote.scripts .q-original, .js .quote.scripts .q-translit { display: block !important; }
+  .js .post .quote.scripts .q-translit { color: var(--muted); }
+}
 /* <x-spoiler> */
 .post details.spoiler { margin: 0.3em 0 1em; border: 1px solid var(--rule); border-radius: 4px; }
 .post details.spoiler > summary { list-style: none; cursor: pointer; padding: 5px 10px; font-weight: 500; }

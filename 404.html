@@ -7,7 +7,7 @@
 <meta name="description" content="Writing by firehymn.">
 <link rel="canonical" href="https://firehymn.github.io/404.html">
 <link rel="alternate" type="application/atom+xml" title="firehymn" href="/feed.xml">
-<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>(function(r){r.className+=" js";try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")r.dataset.theme=t;if(localStorage.getItem("script")==="iast")r.dataset.script="iast"}catch(e){}})(document.documentElement)</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 <script src="/site.js" defer></script>
@@ -18,6 +18,9 @@
   <nav class="site-tools">
     <button type="button" class="search-open" data-search-open aria-label="Search posts" aria-haspopup="dialog">
       <span>Search</span> <kbd data-kbd>Ctrl K</kbd>
+    </button>
+    <button type="button" class="script-toggle" data-script-toggle data-global aria-label="Show transliteration (IAST) by default" aria-pressed="false">
+      <span lang="sa">अ</span><span lang="sa-Latn">a</span>
     </button>
     <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode">
       <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.75a6.25 6.25 0 0 1 0 12.5z" fill="currentColor"/></svg>

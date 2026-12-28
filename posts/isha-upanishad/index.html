@@ -7,7 +7,7 @@
 <meta name="description" content="The Īśa Upaniṣad in Sanskrit, IAST and English, with Śaṅkara&#x27;s commentary on each mantra.">
 <link rel="canonical" href="https://firehymn.github.io/posts/isha-upanishad/">
 <link rel="alternate" type="application/atom+xml" title="firehymn" href="/feed.xml">
-<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>(function(r){r.className+=" js";try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")r.dataset.theme=t;if(localStorage.getItem("script")==="iast")r.dataset.script="iast"}catch(e){}})(document.documentElement)</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 <script src="/site.js" defer></script>
@@ -18,6 +18,9 @@
   <nav class="site-tools">
     <button type="button" class="search-open" data-search-open aria-label="Search posts" aria-haspopup="dialog">
       <span>Search</span> <kbd data-kbd>Ctrl K</kbd>
+    </button>
+    <button type="button" class="script-toggle" data-script-toggle data-global aria-label="Show transliteration (IAST) by default" aria-pressed="false">
+      <span lang="sa">अ</span><span lang="sa-Latn">a</span>
     </button>
     <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode">
       <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.75a6.25 6.25 0 0 1 0 12.5z" fill="currentColor"/></svg>
@@ -40,7 +43,7 @@
 </div>
 </details>
 
-<figure class="quote quote-scripture" id="shanti">
+<figure class="quote quote-scripture scripts" id="shanti">
 <blockquote>
 <div class="q-original" lang="sa">
 <p>ॐ पूर्णमदः पूर्णमिदं पूर्णात्पूर्णमुदच्यते ।<br>
@@ -59,7 +62,7 @@ oṃ śāntiḥ śāntiḥ śāntiḥ ||</p>
 <figcaption>— <cite>Īśa Upaniṣad, śānti mantra</cite></figcaption>
 </figure>
 
-<figure class="quote quote-scripture" id="m1">
+<figure class="quote quote-scripture scripts" id="m1">
 <blockquote>
 <div class="q-original" lang="sa">
 <p>ॐ ईशावास्यमिदँ सर्वं यत्किञ्च जगत्यां जगत् ।<br>
@@ -84,7 +87,7 @@ tena tyaktena bhuñjīthā mā gṛdhaḥ kasya sviddhanam ||</p>
 </div>
 </details>
 
-<figure class="quote quote-scripture" id="m2">
+<figure class="quote quote-scripture scripts" id="m2">
 <blockquote>
 <div class="q-original" lang="sa">
 <p>कुर्वन्नेवेह कर्माणि जिजीविषेच्छतँ समाः ।<br>
@@ -110,7 +113,7 @@ evaṃ tvayi nānyatheto'sti na karma lipyate nare ||</p>
 </div>
 </details>
 
-<figure class="quote quote-scripture" id="m3">
+<figure class="quote quote-scripture scripts" id="m3">
 <blockquote>
 <div class="q-original" lang="sa">
 <p>असुर्या नाम ते लोका अन्धेन तमसाऽऽवृताः ।<br>
@@ -134,7 +137,7 @@ tām̐ste pretyābhigacchanti ye ke cātmahano janāḥ ||</p>
 </div>
 </details>
 
-<figure class="quote quote-scripture" id="m4">
+<figure class="quote quote-scripture scripts" id="m4">
 <blockquote>
 <div class="q-original" lang="sa">
 <p>अनेजदेकं मनसो जवीयो नैनद्देवा आप्नुवन्पूर्वमर्षत् ।<br>
@@ -159,7 +162,7 @@ taddhāvato'nyānatyeti tiṣṭhattasminnapo mātariśvā dadhāti ||</p>
 </div>
 </details>
 
-<figure class="quote quote-scripture" id="m5">
+<figure class="quote quote-scripture scripts" id="m5">
 <blockquote>
 <div class="q-original" lang="sa">
 <p>तदेजति तन्नैजति तद्दूरे तद्वन्तिके ।<br>
@@ -183,7 +186,7 @@ tadantarasya sarvasya tadu sarvasyāsya bāhyataḥ ||</p>
 </div>
 </details>
 
-<figure class="quote quote-scripture" id="m6">
+<figure class="quote quote-scripture scripts" id="m6">
 <blockquote>
 <div class="q-original" lang="sa">
 <p>यस्तु सर्वाणि भूतान्यात्मन्येवानुपश्यति ।<br>
@@ -207,7 +210,7 @@ sarvabhūteṣu cātmānaṃ tato na vijugupsate ||</p>
 </div>
 </details>
 
-<figure class="quote quote-scripture" id="m7">
+<figure class="quote quote-scripture scripts" id="m7">
 <blockquote>
 <div class="q-original" lang="sa">
 <p>यस्मिन्सर्वाणि भूतान्यात्मैवाभूद्विजानतः ।<br>
@@ -231,7 +234,7 @@ tatra ko mohaḥ kaḥ śoka ekatvamanupaśyataḥ ||</p>
 </div>
 </details>
 
-<figure class="quote quote-scripture" id="m8">
+<figure class="quote quote-scripture scripts" id="m8">
 <blockquote>
 <div class="q-original" lang="sa">
 <p>स पर्यगाच्छुक्रमकायमव्रणमस्नाविरँ शुद्धमपापविद्धम् ।<br>
@@ -255,7 +258,7 @@ kavirmanīṣī paribhūḥ svayambhūryāthātathyato'rthān vyadadhācchāśva
 </div>
 </details>
 
-<figure class="quote quote-scripture" id="m9">
+<figure class="quote quote-scripture scripts" id="m9">
 <blockquote>
 <div class="q-original" lang="sa">
 <p>अन्धं तमः प्रविशन्ति येऽविद्यामुपासते ।<br>
@@ -280,7 +283,7 @@ tato bhūya iva te tamo ya u vidyāyām̐ ratāḥ ||</p>
 </div>
 </details>
 
-<figure class="quote quote-scripture" id="m10">
+<figure class="quote quote-scripture scripts" id="m10">
 <blockquote>
 <div class="q-original" lang="sa">
 <p>अन्यदेवाहुर्विद्ययाऽन्यदाहुरविद्यया ।<br>
@@ -304,7 +307,7 @@ iti śuśruma dhīrāṇāṃ ye nastadvicacakṣire ||</p>
 </div>
 </details>
 
-<figure class="quote quote-scripture" id="m11">
+<figure class="quote quote-scripture scripts" id="m11">
 <blockquote>
 <div class="q-original" lang="sa">
 <p>विद्यां चाविद्यां च यस्तद्वेदोभयँ सह ।<br>
@@ -328,7 +331,7 @@ avidyayā mṛtyuṃ tīrtvā vidyayā'mṛtamaśnute ||</p>
 </div>
 </details>
 
-<figure class="quote quote-scripture" id="m12">
+<figure class="quote quote-scripture scripts" id="m12">
 <blockquote>
 <div class="q-original" lang="sa">
 <p>अन्धं तमः प्रविशन्ति येऽसम्भूतिमुपासते ।<br>
@@ -352,7 +355,7 @@ tato bhūya iva te tamo ya u sambhūtyām̐ ratāḥ ||</p>
 </div>
 </details>
 
-<figure class="quote quote-scripture" id="m13">
+<figure class="quote quote-scripture scripts" id="m13">
 <blockquote>
 <div class="q-original" lang="sa">
 <p>अन्यदेवाहुः सम्भवादन्यदाहुरसम्भवात् ।<br>
@@ -376,7 +379,7 @@ iti śuśruma dhīrāṇāṃ ye nastadvicacakṣire ||</p>
 </div>
 </details>
 
-<figure class="quote quote-scripture" id="m14">
+<figure class="quote quote-scripture scripts" id="m14">
 <blockquote>
 <div class="q-original" lang="sa">
 <p>सम्भूतिं च विनाशं च यस्तद्वेदोभयँ सह ।<br>
@@ -400,7 +403,7 @@ vināśena mṛtyuṃ tīrtvā sambhūtyā'mṛtamaśnute ||</p>
 </div>
 </details>
 
-<figure class="quote quote-scripture" id="m15">
+<figure class="quote quote-scripture scripts" id="m15">
 <blockquote>
 <div class="q-original" lang="sa">
 <p>हिरण्मयेन पात्रेण सत्यस्यापिहितं मुखम् ।<br>
@@ -424,7 +427,7 @@ tattvaṃ pūṣannapāvṛṇu satyadharmāya dṛṣṭaye ||</p>
 </div>
 </details>
 
-<figure class="quote quote-scripture" id="m16">
+<figure class="quote quote-scripture scripts" id="m16">
 <blockquote>
 <div class="q-original" lang="sa">
 <p>पूषन्नेकर्षे यम सूर्य प्राजापत्य व्यूह रश्मीन् समूह ।<br>
@@ -448,7 +451,7 @@ tejo yatte rūpaṃ kalyāṇatamaṃ tatte paśyāmi yo'sāvasau puruṣaḥ so
 </div>
 </details>
 
-<figure class="quote quote-scripture" id="m17">
+<figure class="quote quote-scripture scripts" id="m17">
 <blockquote>
 <div class="q-original" lang="sa">
 <p>वायुरनिलममृतमथेदं भस्मान्तँ शरीरम् ।<br>
@@ -472,7 +475,7 @@ oṃ krato smara kṛtam̐ smara krato smara kṛtam̐ smara ||</p>
 </div>
 </details>
 
-<figure class="quote quote-scripture" id="m18">
+<figure class="quote quote-scripture scripts" id="m18">
 <blockquote>
 <div class="q-original" lang="sa">
 <p>अग्ने नय सुपथा राये अस्मान् विश्वानि देव वयुनानि विद्वान् ।<br>

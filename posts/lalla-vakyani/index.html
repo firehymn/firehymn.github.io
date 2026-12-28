@@ -7,7 +7,7 @@
 <meta name="description" content="The 109 sayings of the fourteenth-century Kashmiri mystic Lallā in Grierson and Barnett&#x27;s edition: Kashmiri, English translation and notes.">
 <link rel="canonical" href="https://firehymn.github.io/posts/lalla-vakyani/">
 <link rel="alternate" type="application/atom+xml" title="firehymn" href="/feed.xml">
-<script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>(function(r){r.className+=" js";try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")r.dataset.theme=t;if(localStorage.getItem("script")==="iast")r.dataset.script="iast"}catch(e){}})(document.documentElement)</script>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 <script src="/site.js" defer></script>
@@ -18,6 +18,9 @@
   <nav class="site-tools">
     <button type="button" class="search-open" data-search-open aria-label="Search posts" aria-haspopup="dialog">
       <span>Search</span> <kbd data-kbd>Ctrl K</kbd>
+    </button>
+    <button type="button" class="script-toggle" data-script-toggle data-global aria-label="Show transliteration (IAST) by default" aria-pressed="false">
+      <span lang="sa">अ</span><span lang="sa-Latn">a</span>
     </button>
     <button type="button" class="theme-toggle" data-theme-toggle aria-label="Toggle dark mode">
       <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M8 1.75a6.25 6.25 0 0 1 0 12.5z" fill="currentColor"/></svg>
@@ -51,7 +54,7 @@
 
 <p>The editors print Lallā's Kashmiri only in Roman letters, in Sir George Grierson's system of transcription, and it is given here as they print it. In that system the small raised vowels (<em>ᵃ ⁱ ᵘ</em>) are the faint “mātrā” vowels, <em>ĕ ŏ</em> are short and <em>ö ü</em> are the Kashmiri central vowels; the printed ligature of <em>t</em> and <em>s</em> is written <em>ts</em>. Their text is the one recited, from family tradition, by Dharma-dāsa Darwesh of the village of Gush and written down from his dictation in 1914.</p>
 
-<p>The notes to each saying also give two older texts that the editors print with it. For sayings 1–60 they print the Sanskrit verse rendering by Rājānaka Bhāskara, from the manuscript Stein A or from a printed edition of it; they print it in Roman letters, and it is given here in modern IAST. For about half of the sayings they print, in Devanagari, the text of the same verse in the manuscript Stein B, exactly as it stands there, mistakes and old spelling included (they only divide the words); it is a different text from theirs, with its own readings, and the English does not translate it. The marks ॥ inside its lines are the manuscript's accent marks, and its own verse numbers are kept.</p>
+<p>The notes to each saying also give two older texts that the editors print with it. For sayings 1–60 they print the Sanskrit verse rendering by Rājānaka Bhāskara, from the manuscript Stein A or from a printed edition of it; they print it in Roman letters, and it is given here in modern IAST. For about half of the sayings they print, in Devanagari, the text of the same verse in the manuscript Stein B, exactly as it stands there, mistakes and old spelling included (they only divide the words); it is a different text from theirs, with its own readings, and the English does not translate it. Its transliteration is generated letter for letter from that Devanagari. The marks ॥ inside its lines are the manuscript's accent marks, and its own verse numbers are kept.</p>
 
 <p>The numbering is the edition's, 1–109. Where the editors discuss several sayings together, the notes for all of them follow the last one. Their introduction, their note on Yoga, the appendices on Lallā's language and metre, the concordance of Stein B and the vocabulary are left out; they can be read in <a href="https://archive.org/details/lallavakyani014969mbp">the scan</a>. Their first appendix, the verses attributed to Lallā in J. Hinton Knowles's <em>Dictionary of Kashmiri Proverbs and Sayings</em> (1885), with Knowles's notes, is given at the end.</p>
 
@@ -107,7 +110,7 @@ yatra sarvam idaṃ līnam upadeśaṃ paraṃ tu tat</p>
 </blockquote>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of sayings 1 and 2, from the printed edition</cite></figcaption>
 </figure>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>अभ्यासो सविकास् ॥ लय् उत्थो [v. l. चन्द्र<br>
@@ -118,6 +121,16 @@ yatra sarvam idaṃ līnam upadeśaṃ paraṃ tu tat</p>
 छपिय मुद्रा नाति नाति प्रवेश् ॥<br>
 रजन् दिवस ॥ शिवशक्त ना यत्ति ॥<br>
 मतो को ॥ ता सोयी उपदेश् ॥१४॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>abhyāso savikās || lay uttho [v. l. candra<br>
+gaganas || gagun [sic] milo saṃśraṭṭā ||<br>
+śūnya galo tā anāmaya ||<br>
+ehuya || upadeśa || chyoyī bhaṭṭā ||15<br>
+vāk mānas || kulakaul || nā yatti ||<br>
+chapiya mudrā nāti nāti praveś ||<br>
+rajan divasa || śivaśakta nā yatti ||<br>
+mato ko || tā soyī upadeś ||14||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -217,13 +230,19 @@ bhātam advaitamanasas tena dṛṣṭo ’mareśvaraḥ</p>
 </blockquote>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 5, from the printed edition</cite></figcaption>
 </figure>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>पर् ता पान् ॥ यमी समोय् मानो<br>
 हिहोय् मानोन् दिन् त रात् ॥<br>
 यमी अद्वय् मन् सम्पन्नो<br>
 तमी दिट्ठो सुरगुरुनाथ् ॥२९॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>par tā pān || yamī samoy māno<br>
+hihoy mānon din ta rāt ||<br>
+yamī advay man sampanno<br>
+tamī diṭṭho suragurunāth ||29||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -263,13 +282,19 @@ yair labdho dehavanto ’pi muktās te ’nye ’nyathā sthitāḥ</p>
 </blockquote>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 6, from the printed edition</cite></figcaption>
 </figure>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>चिदानन्दस् ॥ त ज्ञानप्रकाशस् ॥<br>
 यमु चिनो तीम् ॥ जूवन्तीय् ॥ मुक्ती<br>
 विषमीस् संसारनीस् ॥ पाशस् ॥<br>
 अबुधि गण्डा शत् ॥ शत् दिती ॥३१॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>cidānandas || ta jñānaprakāśas ||<br>
+yamu cino tīm || jūvantīy || muktī<br>
+viṣamīs saṃsāranīs || pāśas ||<br>
+abudhi gaṇḍā śat || śat ditī ||31||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -314,13 +339,19 @@ svasyaikyaṃ ca tvayā tena ka āvām iti saṃśayaḥ</p>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 7, from Stein A</cite></figcaption>
 </figure>
 <p>Editors’ note on the Sanskrit: MS. has svasyaikaṃ.</p>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>नाथा पाना ना पर्जाना<br>
 साधित् बाधिम् एह कुदेह ॥<br>
 चि भु चू मि मिलो ना<br>
 चू कु भु कु छ्यों सन्देह ॥५॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>nāthā pānā nā parjānā<br>
+sādhit bādhim eha kudeha ||<br>
+ci bhu cū mi milo nā<br>
+cū ku bhu ku chyoṃ sandeha ||5||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -360,13 +391,19 @@ saṃsārarogeṇākrāntām abalāṃ māṃ cikitsatu</p>
 </blockquote>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 8, from Stein A</cite></figcaption>
 </figure>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>शिव् वा केशव् जिन् वा कमलुज्<br>
 नाथा नाव् धारिनिय् यी यो<br>
 सो मि अबलि कासीतन् भवरुज्<br>
 सो वा सो वा सो वा सो ॥२॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>śiv vā keśav jin vā kamaluj<br>
+nāthā nāv dhāriniy yī yo<br>
+so mi abali kāsītan bhavaruj<br>
+so vā so vā so vā so ||2||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -411,13 +448,19 @@ pṛthvyādīdaṃ gacchati kvāpi sarvam</p>
 </blockquote>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 9, from Stein A</cite></figcaption>
 </figure>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>भान् गलो सुप्रकाशा जोनि<br>
 चन्द्र गलो ता मुतो<br>
 चित्त् ॥ गलो ता किंह ना कोनि<br>
 गय् भवा विसर्जन् कित् ॥२१॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>bhān galo suprakāśā joni<br>
+candra galo tā muto<br>
+citt || galo tā kiṃha nā koni<br>
+gay bhavā visarjan kit ||21||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -457,13 +500,19 @@ yadi jñātam akṣaraṃ tat tvayā tenāpi kā kṣatiḥ</p>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 10, from Stein A</cite></figcaption>
 </figure>
 <p>Editors’ note on the Sanskrit: MS. has jfānam, corrected to jñātam.</p>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>उत्थ रैन्या अर्चने सखर<br>
 अथि अल् ॥ पल् ॥ ता अखुर् ॥ हित् ॥<br>
 यिद् जानक् परमो पद् ॥ अचुर्<br>
 खशे खर् हूंशे खुश् कित् ॥१६॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>uttha rainyā arcane sakhara<br>
+athi al || pal || tā akhur || hit ||<br>
+yid jānak paramo pad || acur<br>
+khaśe khar hūṃśe khuś kit ||16||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -509,13 +558,19 @@ dṛśyaṃ draṣṭā śiṣyate citsvarūpaḥ</p>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 11, from Stein A</cite></figcaption>
 </figure>
 <p>Editors’ note on the Sanskrit: MS. mantrah citte and citsurūpah.</p>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>तन्त् गलि ता मन्त् साती<br>
 मन्त् गलि ता मुचि शून्या ॥<br>
 मूल् [read शून्य] गलि ता अनामय् ॥ मुचि<br>
 एहुय् उपदेश् चिश्रा ॥३६॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>tant gali tā mant sātī<br>
+mant gali tā muci śūnyā ||<br>
+mūl [read śūnya] gali tā anāmay || muci<br>
+ehuy upadeś ciśrā ||36||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -557,13 +612,19 @@ mṛtasya naivāsti hi jātu mṛtyuḥ</p>
 </blockquote>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 12, from Stein A</cite></figcaption>
 </figure>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>हिता कर्ता राज्य् फरि<br>
 देता कर्ता तृपि ना मन् ॥<br>
 विन् लोभा जूव् मरि<br>
 जूवन्तोय् मरि ता सोयि ज्ञानी</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>hitā kartā rājy phari<br>
+detā kartā tṛpi nā man ||<br>
+vin lobhā jūv mari<br>
+jūvantoy mari tā soyi jñānī</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -602,13 +663,19 @@ niyoktā tu niyojyāhaṃ tasyāstīty āvayor bhidā</p>
 </blockquote>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 13, from Stein A</cite></figcaption>
 </figure>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>एमय् मुचि तीमय् ष मि<br>
 श्यामगला चियीविन् तुट्टस् ॥<br>
 एहुय भिन्नाभेद चि ता मि ॥<br>
 चू षन् स्वामी भु षय् मूठुस् ॥१॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>emay muci tīmay ṣa mi<br>
+śyāmagalā ciyīvin tuṭṭas ||<br>
+ehuya bhinnābheda ci tā mi ||<br>
+cū ṣan svāmī bhu ṣay mūṭhus ||1||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -668,7 +735,7 @@ anāmarūpavarṇo ’jo nādavindvātmako ’pi saḥ</p>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of sayings 14 and 15, from Stein A</cite></figcaption>
 </figure>
 <p>Editors’ note on the Sanskrit: MS. has anāmavarno jo rūpo, We follow the printed edition.</p>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>शिव् घोळो केशव् ॥ पलानि ॥<br>
@@ -679,6 +746,16 @@ anāmarūpavarṇo ’jo nādavindvātmako ’pi saḥ</p>
 यस् ॥ नाव् ॥ ना रूप् ॥ वर्ण ना गोत्र<br>
 अजुनिह् ॥ नादबिन्द ॥ तयवानो<br>
 एहुय् ॥ देव् तस् ॥ पिट्ठ खथोस् ॥२०</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>śiv ghoḷo keśav || palāni ||<br>
+brahmā ti pāyaḷyan vilasos<br>
+yogī yogakali parjāni<br>
+aśvār || kuso piṭṭha khathos ||19||<br>
+anāhat || khasvarūp || śūnyālay<br>
+yas || nāv || nā rūp || varṇa nā gotra<br>
+ajunih || nādabinda || tayavāno<br>
+ehuy || dev tas || piṭṭha khathos ||20</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -730,13 +807,19 @@ jāḍyān muktaṃ nīram ādyaṃ śivākhyam</p>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 16, from Stein A</cite></figcaption>
 </figure>
 <p>Editors’ note on the Sanskrit: The printed edition has <em>bodha-nīraṃ</em></p>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>तूठि सलिल् ॥ खटो ता तूठ ॥<br>
 हिम्मे त्रि गय् ॥ भिन्नो भिन्नो विमर्शा<br>
 चेतन् ॥ रव् नारौ बाति ॥ स<br>
 शिवमें चराचर् जग् पश्शा ॥१३॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>tūṭhi salil || khaṭo tā tūṭha ||<br>
+himme tri gay || bhinno bhinno vimarśā<br>
+cetan || rav nārau bāti || sa<br>
+śivameṃ carācar jag paśśā ||13||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -778,13 +861,19 @@ tadvyāptyarthaṃ prāṇacittaikyam eva</p>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 17, from Stein A</cite></figcaption>
 </figure>
 <p>Editors’ note on the Sanskrit: MS. has devaz, and tadvāptyartha. Printed edition has devo 'meyaś citsvarūpo.</p>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>देव् वट्टा देवरो वट्टा<br>
 पिट्ठ बुन् छ्योय् एक वाट् ॥<br>
 पूज् कस् करिक् होट्टा बट्टा<br>
 कर् मनस् त पवनस् ॥ सङ्घाट् ॥७॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>dev vaṭṭā devaro vaṭṭā<br>
+piṭṭha bun chyoy eka vāṭ ||<br>
+pūj kas karik hoṭṭā baṭṭā<br>
+kar manas ta pavanas || saṅghāṭ ||7||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -823,13 +912,19 @@ mālinyam ety udāsīnaṃ rajobhir makuro yathā</p>
 </blockquote>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 18, from Stein A</cite></figcaption>
 </figure>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>आसा भुल् पठीनिम् ॥ सासा<br>
 मि मन्वासा खेद् ना हिय् ॥<br>
 सहजे शङ्कर भच्चू आसा ॥<br>
 मकुरस् ॥ स्वासा मल् क्या पिय् ॥२३॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>āsā bhul paṭhīnim || sāsā<br>
+mi manvāsā khed nā hiy ||<br>
+sahaje śaṅkara bhaccū āsā ||<br>
+makuras || svāsā mal kyā piy ||23||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -910,13 +1005,19 @@ tattvābhyāsaḥ kīrtito ’yaṃ budhendraiḥ</p>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 20, from Stein A</cite></figcaption>
 </figure>
 <p>Editors’ note on the Sanskrit: MS. has budhindraih Cf. verse 26.</p>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>मूढ् जानीत् पशीत् कर् कल्लो<br>
 श्रुतवनो जडरूपी आस्<br>
 योसो यी दपी तस् ती भन्नो<br>
 एहुय् तत्त्वविद् छ्योयी अभ्यास ॥४७॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>mūḍh jānīt paśīt kar kallo<br>
+śrutavano jaḍarūpī ās<br>
+yoso yī dapī tas tī bhanno<br>
+ehuy tattvavid chyoyī abhyāsa ||47||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -969,13 +1070,19 @@ viśuddhabodhāmṛtapānasvasthā</p>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 21, from Stein A</cite></figcaption>
 </figure>
 <p>Editors’ note on the Sanskrit: Printed edition has supuspaih.</p>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>गाल् ॥ गण्डेनिम् ॥ भुल् ॥ पठेनिं<br>
 दपेनिं यस् ये रुचि ॥<br>
 सहज कुसुम पूज् करेनिं ॥<br>
 भु अमलान्यो त कस् ॥ क्या</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>gāl || gaṇḍenim || bhul || paṭheniṃ<br>
+dapeniṃ yas ye ruci ||<br>
+sahaja kusuma pūj kareniṃ ||<br>
+bhu amalānyo ta kas || kyā</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -1016,13 +1123,19 @@ svāhantvarāhuṃ grasate ca sadyaḥ</p>
 </blockquote>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 22, from Stein A</cite></figcaption>
 </figure>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>दिन् ॥ छ्योजि ता रजन्<br>
 भूतुल् गगनस् कनो त कस्सि ॥<br>
 चन्द्र गह् यासो मावस्सि ॥<br>
 शिव् ॥ पूजुन् ग्वाहिय् चित्तात्मसि ॥१८॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>din || chyoji tā rajan<br>
+bhūtul gaganas kano ta kassi ||<br>
+candra gah yāso māvassi ||<br>
+śiv || pūjun gvāhiy cittātmasi ||18||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -1064,13 +1177,19 @@ viśuddhabodhaikasvarūpam eva</p>
 </blockquote>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 23, from Stein A</cite></figcaption>
 </figure>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>मनस् मन् ॥ भवसरस् ॥<br>
 छ्योढू कोप् ॥ निरिस् ता नारछ्युक्<br>
 लिकान् ॥ लक्ष्य् ॥ तूला कोटू<br>
 तुलि तूलो ता तुल् ना अक् ॥१२॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>manas man || bhavasaras ||<br>
+chyoḍhū kop || niris tā nārachyuk<br>
+likān || lakṣy || tūlā koṭū<br>
+tuli tūlo tā tul nā ak ||12||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -1223,13 +1342,19 @@ sa mukto, nottamarṇād yo gṛhṇāty arthaṃ hi so ’nṛṇaḥ</p>
 </blockquote>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 27, from Stein A</cite></figcaption>
 </figure>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>खिना गण्डना निशा मन् ॥ दूरो ॥<br>
 भ्रान्त् चेमु चाव् तीमे गै खस्ती<br>
 शास्त्र् ॥ भूजीत ॥ छ्यो यमभट्ट<br>
 सहो ना पचो ता दन्या लस्ती ॥८॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>khinā gaṇḍanā niśā man || dūro ||<br>
+bhrānt cemu cāv tīme gai khastī<br>
+śāstr || bhūjīta || chyo yamabhaṭṭa<br>
+saho nā paco tā danyā lastī ||8||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -1269,13 +1394,19 @@ mano vivekitāṃ neyam alaṃ bhogānucintanaiḥ</p>
 </blockquote>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 28, from Stein A</cite></figcaption>
 </figure>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>यवा तूठ् चलि ते अम्बुर् ॥ हिता ॥<br>
 क्षुध् चलि ते आहार् ॥ अन्न्<br>
 चित्ता स्वपरविचारस् पित्ता<br>
 चिन्ता देहस् वन् क्यावन् ॥२६॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>yavā tūṭh cali te ambur || hitā ||<br>
+kṣudh cali te āhār || ann<br>
+cittā svaparavicāras pittā<br>
+cintā dehas van kyāvan ||26||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -1462,13 +1593,19 @@ yasyātmabhūtaḥ sa kam arcayed budhaḥ</p>
 </blockquote>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 33, from Stein A</cite></figcaption>
 </figure>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>द्वादशान्त् मण्डल् ॥ यस् ॥<br>
 नासिकि पवुन् ॥ अनाहत् रव् ॥<br>
 सायम् ॥ अन्तिहि कल्यन् चज्यी<br>
 छ्यो स्वपमे देवचुन् करव् ॥११॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>dvādaśānt maṇḍal || yas ||<br>
+nāsiki pavun || anāhat rav ||<br>
+sāyam || antihi kalyan cajyī<br>
+chyo svapame devacun karav ||11||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -1592,13 +1729,19 @@ dūrvāsthalaṃ bhāty atinīlam ārāt</p>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 36, from Stein A</cite></figcaption>
 </figure>
 <p>Editors’ note on the Sanskrit: Printed edition has moksikadhiyah.</p>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>पृथिवून् ॥ तीर्था गमनिय् ॥ सद्यस्ति<br>
 ग्वारहा सुरदर्शन् ता मीलो ॥<br>
 चित्ता पत्तोत् ॥ मौ निष्पत्त् अस्ति<br>
 दिशिह दूर्या द्रमुन् नीलो</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>pṛthivūn || tīrthā gamaniy || sadyasti<br>
+gvārahā suradarśan tā mīlo ||<br>
+cittā pattot || mau niṣpatt asti<br>
+diśiha dūryā dramun nīlo</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -1739,7 +1882,7 @@ maunākhyamantreṇa samarcayeśam</p>
 </blockquote>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of sayings 39 and 40, from Stein A</cite></figcaption>
 </figure>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>कुसो पूषी त कुसा पूषान्यी<br>
@@ -1750,6 +1893,16 @@ maunākhyamantreṇa samarcayeśam</p>
 भावकुसुम् ॥ लागोजिस् ॥ पूजि ॥<br>
 शशिरस दोजिस् ॥ गड्य जल् धान्यी<br>
 छुपि मन्त्रा निद्रि ओजि ॥१०॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>kuso pūṣī ta kusā pūṣānyī<br>
+kuso kusum || lāgojis || pūji<br>
+kava gaḍya dījis jal<br>
+kavā mantrā śaṅkar || oji ||9||<br>
+man || pūṣī tā iccha pūṣāṇyī<br>
+bhāvakusum || lāgojis || pūji ||<br>
+śaśirasa dojis || gaḍya jal dhānyī<br>
+chupi mantrā nidri oji ||10||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -1794,13 +1947,19 @@ ucchvāsamātreṇa dhṛtiṃ bhajāmi</p>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 41, from Stein A</cite></figcaption>
 </figure>
 <p>Editors’ note on the Sanskrit: Printed edition has pathātha kena.</p>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>योजि कव दिशी कव जाना<br>
 गछीजि कव दिशी कम् सत् ॥<br>
 अष्टदल् (sic) कमल् ॥ वसवाना<br>
 छनीस् ॥ फुक्कस् कांछ्य ना सत् ॥४६॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>yoji kava diśī kava jānā<br>
+gachīji kava diśī kam sat ||<br>
+aṣṭadal (sic) kamal || vasavānā<br>
+chanīs || phukkas kāṃchya nā sat ||46||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -2014,13 +2173,19 @@ kṛtapradeśāntaramārgaṇena</p>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 46, from Stein A</cite></figcaption>
 </figure>
 <p>Editors’ note on the Sanskrit: Printed edition has eatpura eva santam, paśyatmadevam, and kria.</p>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>अस्सि पुन्दि जामि चास्सि ॥<br>
 नितुह् स्नान् करि ता तीर्थन् ॥<br>
 वह्री वहस् नन्नोय् आसि<br>
 निशि छ्योयी ता पर्जन्तान् ॥३॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>assi pundi jāmi cāssi ||<br>
+nituh snān kari tā tīrthan ||<br>
+vahrī vahas nannoy āsi<br>
+niśi chyoyī tā parjantān ||3||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -2062,13 +2227,19 @@ bhūtaṃ sthitaṃ bhāvi ca dehijātam</p>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 47, from Stein A</cite></figcaption>
 </figure>
 <p>Editors’ note on the Sanskrit: Printed edition has the last line yāvat pramānai khalu dehijātam.</p>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>यत् सर् सर्षपफलो ना विचि<br>
 तत् सर् सकलीय् ॥ पूज्नो च्यिन्<br>
 मृग् स्रगाल् ॥ गण्डी जलहस्ती<br>
 जिन् ना जिन् ता ततोय् पिन् ॥४॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>yat sar sarṣapaphalo nā vici<br>
+tat sar sakalīy || pūjno cyin<br>
+mṛg sragāl || gaṇḍī jalahastī<br>
+jin nā jin tā tatoy pin ||4||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -2287,7 +2458,7 @@ kaṣṭena labhyaṃ śṛṇu taṃ guroḥ śivam</p>
 </blockquote>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of sayings 51–54, from the printed edition</cite></figcaption>
 </figure>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>यसै शिल् पीठस् ॥ ता वट्टस्<br>
@@ -2302,6 +2473,20 @@ kaṣṭena labhyaṃ śṛṇu taṃ guroḥ śivam</p>
 एहिय् ॥ भार्यरूपी विशेषा ॥<br>
 एहिय् ॥ मायिरूपी जीवू हियिय् ॥<br>
 शिव् छ्योयी कष्टो त चिन् ॥ उपदेशा ॥३२॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>yasai śil pīṭhas || tā vaṭṭas<br>
+sayī śil pṛthivānīs deśā<br>
+sai śil śobhavānī graṭṭas<br>
+śiv chyoyī kaṣṭo ta cin || upadeśā ||33||<br>
+rav mata ātmathali tāpītan ||<br>
+tāpītan || uttami deśā ||<br>
+varṇa mata loṭo gṛha acītan ||<br>
+śiv chyoy kaṣṭo ta cin upadeśā ||35||<br>
+ehiy mātṛrūpī pay dīyiy ||<br>
+ehiy || bhāryarūpī viśeṣā ||<br>
+ehiy || māyirūpī jīvū hiyiy ||<br>
+śiv chyoyī kaṣṭo ta cin || upadeśā ||32||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -2407,7 +2592,7 @@ siddhānta evaṃ munibhiḥ pradiṣṭaḥ</p>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of sayings 56 and 57, from the printed edition</cite></figcaption>
 </figure>
 <p>Editors’ note on the Sanskrit: The a of mamaitam and i of kim are lengthened before the cæsura; cf. verses 82 and 50.</p>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>ये गुरा परमेसुरा<br>
@@ -2418,6 +2603,16 @@ siddhānta evaṃ munibhiḥ pradiṣṭaḥ</p>
 हीळीस् ताँ छ्योयी ईसुर् सुतो ॥<br>
 मानसमण्डल् ॥ नदू वहवन्यी ॥<br>
 हहू तव तूळनो (sic) हाहू ॥ तव ततो ॥४५॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>ye gurā paramesurā<br>
+dapum antur vitto ||<br>
+danavai upanyāya kandapurā<br>
+hahū || kava tūḷaro (sic) hāhū || kava tatī ||44||<br>
+nābhisthān || chyiyī prakat (sic) jalavanyī<br>
+hīḷīs tām̐ chyoyī īsur suto ||<br>
+mānasamaṇḍal || nadū vahavanyī ||<br>
+hahū tava tūḷano (sic) hāhū || tava tato ||45||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -2461,13 +2656,19 @@ dravyaṃ tad evāsti mamātra tantram</p>
 </blockquote>
 <figcaption>— Rājānaka Bhāskara, <cite>Sanskrit rendering of saying 58, from the printed edition</cite></figcaption>
 </figure>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>यो यी कम्म् करमो ॥ अर्चुंय् ॥<br>
 रसनि उच्चरि तेमै मन्त्र्<br>
 एहुय् ॥ लगों देहस् ॥ पर्चुंय् ॥<br>
 सोयी परमशिवानो तन्त्र् ॥२४॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>yo yī kamm karamo || arcuṃy ||<br>
+rasani uccari temai mantr<br>
+ehuy || lagoṃ dehas || parcuṃy ||<br>
+soyī paramaśivāno tantr ||24||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -2576,13 +2777,19 @@ Then, where'er I may go, there is it well for me,</p>
 <details class="spoiler">
 <summary>Notes on saying 61</summary>
 <div class="spoiler-body">
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>यो यो कम्म् करि सो पानस् ॥<br>
 मि जानो जि बियीस् ॥ कीवूस्<br>
 अन्ते अन्त हारीयि प्राणस्<br>
 यौळी गच्छ ता तौळी छ्योस् ॥२२॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>yo yo kamm kari so pānas ||<br>
+mi jāno ji biyīs || kīvūs<br>
+ante anta hārīyi prāṇas<br>
+yauḷī gaccha tā tauḷī chyos ||22||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -2666,13 +2873,19 @@ Then, as thou wilt know, so wilt thou be.</p>
 <details class="spoiler">
 <summary>Notes on saying 64</summary>
 <div class="spoiler-body">
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>कलना कालजाली यिद् ॥ विगलो<br>
 कन्दिव् ॥ गेह् ॥ कन्दिव् वनवास् ॥<br>
 जानीत् ॥ सर्वगत् ॥ प्रभ् ॥ अमलो ॥<br>
 यीथोय् जानक् ॥ तीथोय् आस ॥३८॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>kalanā kālajālī yid || vigalo<br>
+kandiv || geh || kandiv vanavās ||<br>
+jānīt || sarvagat || prabh || amalo ||<br>
+yīthoy jānak || tīthoy āsa ||38||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -2703,13 +2916,19 @@ On him alone is ever gracious the Lord of the Chiefest of gods.</p>
 <details class="spoiler">
 <summary>Notes on saying 65</summary>
 <div class="spoiler-body">
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>शिव शिव करान्त यमी लोये<br>
 चज्यीस् ॥ भयु भङ्ग ॥ ता द्रत् ॥<br>
 यमी अद्वय ॥ मन<br>
 तमी प्रसन्नो सुरगुरुनाथ् ॥३०॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>śiva śiva karānta yamī loye<br>
+cajyīs || bhayu bhaṅga || tā drat ||<br>
+yamī advaya || mana<br>
+tamī prasanno suragurunāth ||30||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -2849,13 +3068,19 @@ For they are like unto a suckling child, that tosseth restless on its mother’s
 <summary>Notes on saying 70</summary>
 <div class="spoiler-body">
 <p>Variant readings given by the editors: <em>* V. l. zūrĕ † V. l. mūrē</em>.</p>
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>चित्ता अमरपथि थावेजि<br>
 ते चावीत ता लगिय् ॥<br>
 तत्या चू कङ्कित् सन्धारेजि<br>
 दद्वो शोळो ता कुछ्यि ता ना मूळि ॥२८॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>cittā amarapathi thāveji<br>
+te cāvīta tā lagiy ||<br>
+tatyā cū kaṅkit sandhāreji<br>
+dadvo śoḷo tā kuchyi tā nā mūḷi ||28||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -2888,13 +3113,19 @@ Then wilt thou know what, and how little firm, is their realm of power.</p>
 <details class="spoiler">
 <summary>Notes on saying 71</summary>
 <div class="spoiler-body">
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>मारुक् मारभूत पाराशुक्<br>
 कान् मरीत् मारिनिय्<br>
 मनय् खिन्न् दीस्<br>
 अलें आसुव् [—] ङखिनिस्तशर् कव दीय्</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>māruk mārabhūta pārāśuk<br>
+kān marīt māriniy<br>
+manay khinn dīs<br>
+aleṃ āsuv [—] ṅakhinistaśar kava dīy</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -3004,7 +3235,7 @@ In union with the Soul-light, and so expelled the fear of death.</p>
 <details class="spoiler">
 <summary>Notes on sayings 73–76</summary>
 <div class="spoiler-body">
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>चामर् ॥ छत्र् रथ् सिंहासन् ॥<br>
@@ -3023,6 +3254,24 @@ In union with the Soul-light, and so expelled the fear of death.</p>
 यीम् पद् दपीतीम् हृदि अङ्क ॥<br>
 कारुणी प्रोणोकी गरीजि लज्जि<br>
 कीन् ॥ कासूय् ॥ मरणञी शङ्क ॥४१॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>cāmar || chatr rath siṃhāsan ||<br>
+hlād || tūlay paryaṅka ||<br>
+kyā mānīt || sthir || iti āsun ||<br>
+kīn || kāsūy maraṇañī śaṅka ||39||<br>
+kyā buḍokh || sut sodari dāri ||<br>
+dhāri loḷīt piy bhavapaṅka<br>
+yamabhaṭṭa karaniya krūradhāri<br>
+kīn kāsūy maraṇañī śaṅka ||40||<br>
+karm jū kāraṇa tri kumbhīt ||<br>
+yava labhak || paralokas<br>
+uttha khasa || saryā maṇḍalo cabhīta ||<br>
+tavai caliy maraṇañī śaṅka ||37||<br>
+jñāna ambar pairīma lajji<br>
+yīm pad dapītīm hṛdi aṅka ||<br>
+kāruṇī proṇokī garīji lajji<br>
+kīn || kāsūy || maraṇañī śaṅka ||41||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -3056,13 +3305,19 @@ Not till then wilt thou gain the knowledge of the place of the Supreme, and (tho
 <details class="spoiler">
 <summary>Notes on saying 77</summary>
 <div class="spoiler-body">
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>मारीत् पञ्चभूत् तें हण्डे<br>
 चेतुन् धान वाखुर् दित ॥<br>
 जानहा परमो पद् यिद् रण्डे<br>
 खशे खुर् हशे खुर् कित् ॥१७॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>mārīt pañcabhūt teṃ haṇḍe<br>
+cetun dhāna vākhur dita ||<br>
+jānahā paramo pad yid raṇḍe<br>
+khaśe khur haśe khur kit ||17||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -3115,7 +3370,7 @@ That supreme station to which thou wilt attain is the Spirit-Śiva.</p>
 <details class="spoiler">
 <summary>Notes on sayings 78 and 79</summary>
 <div class="spoiler-body">
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>कुसो डङ्गि त कुसो जागि<br>
@@ -3126,6 +3381,16 @@ That supreme station to which thou wilt attain is the Spirit-Śiva.</p>
 दाहुय् पञ्च इन्द्रिय् चिलेया (sic)<br>
 पुछे हरस पूजि लगि (sic)<br>
 एहुय् चेतन् शिव् मिलेया ॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>kuso ḍaṅgi ta kuso jāgi<br>
+kuso sar vatri tileyā<br>
+kuso haras [pūji lāgi<br>
+kuso paramapad mileyā ||<br>
+man ḍaṅgi tā akul jāgi<br>
+dāhuy pañca indriy cileyā (sic)<br>
+puche harasa pūji lagi (sic)<br>
+ehuy cetan śiv mileyā ||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -3168,13 +3433,19 @@ Hardly, in sooth, is Śiva to be found. Meditate therefore on the doctrine.</p>
 <details class="spoiler">
 <summary>Notes on saying 80</summary>
 <div class="spoiler-body">
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>जानिहा नाडीदला मन् ॥ रट्टीत्<br>
 चट्टीत् ॥ वट्टीत् ॥ कुट्टीत् ॥ क्लेश ॥<br>
 जानिहा अस्तरसायुन् ॥ घट्टीत् ॥<br>
 शिव् छ्योयी कष्टो त चिन् ॥ उपदेश ॥३४॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>jānihā nāḍīdalā man || raṭṭīt<br>
+caṭṭīt || vaṭṭīt || kuṭṭīt || kleśa ||<br>
+jānihā astarasāyun || ghaṭṭīt ||<br>
+śiv chyoyī kaṣṭo ta cin || upadeśa ||34||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>
@@ -3208,7 +3479,7 @@ Still I am the same Lallā, and what profit was it all to me?</p>
 <details class="spoiler">
 <summary>Notes on saying 81</summary>
 <div class="spoiler-body">
-<figure class="quote quote-commentary">
+<figure class="quote quote-commentary scripts">
 <blockquote>
 <div class="q-original" lang="ks">
 <p>मद् पिवूं सिन्धजलनि यातो<br>
@@ -3219,6 +3490,16 @@ Still I am the same Lallā, and what profit was it all to me?</p>
 रङ्गन् लीलमि कीयम् ॥ काच ॥<br>
 कैती खियम् ॥ मनुषमांसकी नली ॥<br>
 सयी भु लज्ज ता गौ मि क्यात् ॥४३॥</p>
+</div>
+<div class="q-translit" lang="ks-Latn">
+<p>mad pivūṃ sindhajalani yāto<br>
+raṅgan līlakīya din ta rāt ||<br>
+māṃs carvaṇa || bhakṣyoṃ kāto<br>
+sayī bhu lajj ta gau mi kyāt ||<br>
+mad pīvūm sindhujalani yāto<br>
+raṅgan līlami kīyam || kāca ||<br>
+kaitī khiyam || manuṣamāṃsakī nalī ||<br>
+sayī bhu lajja tā gau mi kyāt ||43||</p>
 </div>
 </blockquote>
 <figcaption>— <cite>Stein B manuscript (variant text)</cite></figcaption>

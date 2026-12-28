@@ -5,8 +5,99 @@
   <link href="https://firehymn.github.io/"/>
   <link rel="self" href="https://firehymn.github.io/feed.xml"/>
   <id>https://firehymn.github.io/</id>
-  <updated>2026-12-09T00:00:00Z</updated>
+  <updated>2026-12-27T00:00:00Z</updated>
   <author><name>firehymn</name></author>
+  <entry>
+    <title>The Sayings of Lalla (Lallā-vākyāni)</title>
+    <link href="https://firehymn.github.io/posts/lalla-vakyani/"/>
+    <id>https://firehymn.github.io/posts/lalla-vakyani/</id>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>The 109 sayings of the fourteenth-century Kashmiri mystic Lallā in Grierson and Barnett&#x27;s edition: Kashmiri, English translation and notes.</summary>
+    <category term="lalla"/>
+    <category term="kashmir"/>
+    <category term="shaiva"/>
+    <category term="poetry"/>
+    <category term="devotion"/>
+  </entry>
+  <entry>
+    <title>The Dakṣiṇāmūrti Stotra, with Sureśvara&#x27;s Mānasollāsa</title>
+    <link href="https://firehymn.github.io/posts/dakshinamurti-stotra/"/>
+    <id>https://firehymn.github.io/posts/dakshinamurti-stotra/</id>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Śaṅkara&#x27;s ten-verse hymn to Dakṣiṇāmūrti and Sureśvara&#x27;s Mānasollāsa on it, in Sanskrit, IAST and Alladi Mahādeva Śāstrī&#x27;s English, with his notes.</summary>
+    <category term="dakshinamurti"/>
+    <category term="sankara"/>
+    <category term="suresvara"/>
+    <category term="hymn"/>
+    <category term="advaita"/>
+  </entry>
+  <entry>
+    <title>Brahma Sūtras with Śaṅkara&#x27;s Commentary, Chapter 4</title>
+    <link href="https://firehymn.github.io/posts/brahma-sutras-4/"/>
+    <id>https://firehymn.github.io/posts/brahma-sutras-4/</id>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Brahma Sūtras, chapter 4 (Phala), with Śaṅkara&#x27;s commentary: meditation, the path after death, and release.</summary>
+    <category term="brahma-sutra"/>
+    <category term="sankara"/>
+    <category term="vedanta"/>
+    <category term="commentary"/>
+    <category term="advaita"/>
+  </entry>
+  <entry>
+    <title>Brahma Sūtras with Śaṅkara&#x27;s Commentary, Chapter 3</title>
+    <link href="https://firehymn.github.io/posts/brahma-sutras-3/"/>
+    <id>https://firehymn.github.io/posts/brahma-sutras-3/</id>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Brahma Sūtras, chapter 3 (Sādhana), with Śaṅkara&#x27;s commentary: rebirth, the self&#x27;s states, the meditations, knowledge.</summary>
+    <category term="brahma-sutra"/>
+    <category term="sankara"/>
+    <category term="vedanta"/>
+    <category term="commentary"/>
+    <category term="advaita"/>
+  </entry>
+  <entry>
+    <title>Brahma Sūtras with Śaṅkara&#x27;s Commentary, Chapter 2</title>
+    <link href="https://firehymn.github.io/posts/brahma-sutras-2/"/>
+    <id>https://firehymn.github.io/posts/brahma-sutras-2/</id>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Brahma Sūtras, chapter 2 (Avirodha), with Śaṅkara&#x27;s commentary: no conflict with reason, rival systems weighed.</summary>
+    <category term="brahma-sutra"/>
+    <category term="sankara"/>
+    <category term="vedanta"/>
+    <category term="commentary"/>
+    <category term="advaita"/>
+  </entry>
+  <entry>
+    <title>Brahma Sūtras with Śaṅkara&#x27;s Commentary, Chapter 1</title>
+    <link href="https://firehymn.github.io/posts/brahma-sutras-1/"/>
+    <id>https://firehymn.github.io/posts/brahma-sutras-1/</id>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Brahma Sūtras, chapter 1 (Samanvaya), with Śaṅkara&#x27;s commentary: how the Upaniṣads all point to Brahman.</summary>
+    <category term="brahma-sutra"/>
+    <category term="sankara"/>
+    <category term="vedanta"/>
+    <category term="commentary"/>
+    <category term="advaita"/>
+  </entry>
+  <entry>
+    <title>Madhusūdana Sarasvatī&#x27;s Bhaktirasāyana</title>
+    <link href="https://firehymn.github.io/posts/bhaktirasayana/"/>
+    <id>https://firehymn.github.io/posts/bhaktirasayana/</id>
+    <published>2026-12-27T00:00:00Z</published>
+    <updated>2026-12-27T00:00:00Z</updated>
+    <summary>Madhusūdana Sarasvatī&#x27;s Bhaktirasāyana, on devotion as the mind&#x27;s melting into the Lord and as rasa: new translation.</summary>
+    <category term="bhakti"/>
+    <category term="madhusudana"/>
+    <category term="advaita"/>
+    <category term="devotion"/>
+    <category term="rasa"/>
+  </entry>
   <entry>
     <title>Library</title>
     <link href="https://firehymn.github.io/posts/library/"/>

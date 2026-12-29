@@ -101,6 +101,17 @@ header.site {
 .site-title { color: var(--fg); font-weight: 650; letter-spacing: 0.01em; }
 .site-tools { display: flex; gap: 6px; }
 .search-open { font-size: 12px; }
+/* "Resume reading" / "Save my spot" (site.js, long posts only): ordinary top-bar buttons, left of Search. */
+.spot { display: flex; gap: 6px; font-size: 12px; }
+.spot-ref { margin-left: 0.4em; color: var(--muted); font-feature-settings: "tnum" 1; }
+.spot-on::before { content: ""; width: 6px; height: 6px; margin-right: 6px; border-radius: 50%; background: var(--accent); }
+.spot button { white-space: nowrap; gap: 0; }
+.spot-more { margin-left: 0.3em; }
+.spot-kbd { margin-left: 6px; }
+@media (max-width: 34rem) {
+  .spot-ref, .spot-more, .spot-kbd { display: none; }
+  .site-tools:has(.spot button) .search-open kbd { display: none; }
+}
 footer.site {
   margin-top: 2.5rem;
   padding-top: 0.5rem;
@@ -179,27 +190,35 @@ ul.posts .summary { grid-column: 2 / -1; margin: 1px 0 0; color: var(--muted); f
 .post .quote-commentary { font-size: 14px; }
 .post .quote-commentary blockquote { margin-left: 0.8em; }
 
-/* Script switch. A quote with both Devanagari and IAST shows one at a time (site.js adds the small
-   अ|a switch). The page default comes from data-script on <html> (the header switch, remembered); a quote's
-   own data-script overrides it. Without JavaScript, and in print, both stay visible. */
+/* Script switch. A quote with both Devanagari and IAST shows one at a time, or neither (site.js adds the small
+   अ|a|crossed-eye switch, three states). The page default comes from data-script on <html> (the header switch,
+   remembered): absent = Devanagari, "iast", or "none" (Sanskrit hidden; the translation stays). A quote's own
+   data-script overrides it. Without JavaScript, and in print, both stay visible. */
 .script-toggle { gap: 0; padding: 0 2px; font-size: 12px; }
 .script-toggle span { padding: 0 4px; border-radius: 3px; color: var(--faint); line-height: 18px; }
 .script-toggle span[lang="sa"] { font-family: "Kohinoor Devanagari", "Nirmala UI", "Noto Sans Devanagari", "Mangal", var(--sans); }
-.script-toggle[aria-pressed="false"] span[lang="sa"],
-.script-toggle[aria-pressed="true"] span[lang="sa-Latn"] { color: var(--fg); background: var(--hover); }
+.script-toggle .s-hide { display: inline-flex; align-items: center; height: 18px; }
+.script-toggle:not([data-state]) span[lang="sa"],
+.script-toggle[data-state="deva"] span[lang="sa"],
+.script-toggle[data-state="iast"] span[lang="sa-Latn"],
+.script-toggle[data-state="none"] .s-hide { color: var(--fg); background: var(--hover); }
 .script-toggle:hover { background: none; }
 .script-toggle:hover span { color: var(--muted); }
-.script-toggle[aria-pressed="false"]:hover span[lang="sa"],
-.script-toggle[aria-pressed="true"]:hover span[lang="sa-Latn"] { color: var(--fg); }
+.script-toggle[data-state="deva"]:hover span[lang="sa"],
+.script-toggle[data-state="iast"]:hover span[lang="sa-Latn"],
+.script-toggle[data-state="none"]:hover .s-hide { color: var(--fg); }
 .post .quote .script-toggle { float: right; height: 20px; margin: 1px 0 2px 10px; font-size: 11px; border-color: transparent; }
 .post .quote:hover .script-toggle, .post .quote .script-toggle:focus-visible { border-color: var(--rule); }
 .js .quote.scripts .q-translit,
-.js[data-script="iast"] .quote.scripts .q-original { display: none; }
+.js[data-script="iast"] .quote.scripts .q-original,
+.js[data-script="none"] .quote.scripts .q-original { display: none; }
 .js[data-script="iast"] .quote.scripts .q-translit { display: block; }
 .js .quote.scripts[data-script="deva"] .q-original { display: block; }
 .js .quote.scripts[data-script="deva"] .q-translit { display: none; }
 .js .quote.scripts[data-script="iast"] .q-original { display: none; }
 .js .quote.scripts[data-script="iast"] .q-translit { display: block; }
+.js .quote.scripts[data-script="none"] .q-original,
+.js .quote.scripts[data-script="none"] .q-translit { display: none; }
 .js .post .quote.scripts .q-translit { color: var(--fg); }
 @media print {
   .script-toggle { display: none !important; }

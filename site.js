@@ -206,7 +206,9 @@
       fits = room >= MIN;
       if (fits) {
         var w = Math.min(room, MAX);
-        float.style.width = w + "px";
+        // The list starts where it always did but reaches right up to the text column: long entries run into the
+        // gap and stop at the column's edge (see .toc-float in style.css).
+        float.style.width = (w + GAP) + "px";
         float.style.left = (main.getBoundingClientRect().left - GAP - w) + "px";
       }
     }

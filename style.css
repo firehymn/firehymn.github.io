@@ -300,14 +300,24 @@ dialog.search::backdrop { background: rgba(10, 10, 12, 0.35); backdrop-filter: b
 .toc li { margin: 0.12em 0; }
 .toc li.toc-h3 { padding-left: 1em; }
 .toc-float {
-  position: fixed; top: 1.25rem; z-index: 5; margin: 0; max-height: calc(100vh - 2.5rem); overflow-y: auto;
+  position: fixed; top: 1.25rem; z-index: 5; margin: 0; max-height: calc(100vh - 2.5rem); overflow: auto;
   padding: 2px 0; scrollbar-width: thin; opacity: 0; visibility: hidden; transition: opacity 0.15s, visibility 0.15s;
 }
 .toc-float.shown { opacity: 1; visibility: visible; }
+/* Each entry stays on one line. The list's right edge is the text column's left edge (site.js), so a long entry
+   runs into the gap and is cut off there, as if it went on behind the text; scrolling the list sideways shows
+   the rest. The rule (and the current entry's highlight) stays pinned at the left while the list scrolls, with
+   a strip of page colour that the scrolled text passes under. */
+.toc-float .toc-title { position: sticky; left: 0; }
 .toc-float li { margin: 0; }
-.toc-float a { display: block; padding: 2px 0 2px 9px; border-left: 2px solid var(--rule); }
 .toc-float li.toc-h3 { padding-left: 0; }
-.toc-float li.toc-h3 a { padding-left: 19px; }
-.toc-float a.active { border-left-color: var(--accent); font-weight: 600; }
+.toc-float a { display: flex; width: max-content; min-width: 100%; padding: 2px 0; white-space: nowrap; }
+.toc-float a::before {
+  content: ""; position: sticky; left: 0; z-index: 1; flex: none; width: 9px;
+  background: linear-gradient(to right, var(--rule) 2px, var(--bg) 2px);
+}
+.toc-float li.toc-h3 a::before { width: 19px; }
+.toc-float a.active { font-weight: 600; }
+.toc-float a.active::before { background: linear-gradient(to right, var(--accent) 2px, var(--bg) 2px); }
 @media (prefers-reduced-motion: reduce) { .toc-float { transition: none; } }
 @media print { .toc-float { display: none; } }

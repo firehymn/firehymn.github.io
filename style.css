@@ -287,7 +287,7 @@ dialog.search::backdrop { background: rgba(10, 10, 12, 0.35); backdrop-filter: b
 .search-results:empty { display: none; }
 .search-results a {
   display: grid;
-  grid-template-columns: 5.75rem minmax(0, 1fr) auto;
+  grid-template-columns: 5.75rem minmax(0, 1fr);
   column-gap: 0.6rem;
   align-items: baseline;
   padding: 5px 8px;
@@ -295,7 +295,16 @@ dialog.search::backdrop { background: rgba(10, 10, 12, 0.35); backdrop-filter: b
 }
 .search-results [aria-selected="true"] a { background: var(--hover); }
 .search-results .r-title { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.search-results .r-tags { font: 11px var(--mono); color: var(--muted); white-space: nowrap; }
+/* Tags sit under the title as small subtext, so the title gets the whole row. */
+.search-results .r-tags { grid-column: 2; margin-top: 1px; font: 10.5px/1.35 var(--mono); color: var(--muted); }
+.search-results .r-tags:empty { display: none; }
+@media (max-width: 34rem) {
+  /* Phones: the title gets its own full line (and may wrap); date and tags share the small line under it. */
+  .search-results a { grid-template-columns: auto minmax(0, 1fr); }
+  .search-results .r-title { grid-column: 1 / -1; white-space: normal; }
+  .search-results a time { grid-row: 2; font-size: 10.5px; }
+  .search-results .r-tags { grid-row: 2; }
+}
 .search-results mark { background: var(--mark); color: inherit; border-radius: 2px; }
 .search-results .r-empty { padding: 10px 8px; color: var(--muted); }
 .search-hint {
